@@ -33,6 +33,8 @@ kotlin {
   }
 
   sourceSets.commonMain.dependencies {
+    implementation("org.jetbrains.compose.runtime:runtime:1.13.0")
+    implementation("org.jetbrains.compose.ui:ui:1.13.0")
     implementation("pl.mareklangiewicz:uwidgets-demo:$stagedVersion")
   }
 }
