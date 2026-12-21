@@ -31,7 +31,7 @@ pluginManagement {
 }
 
 plugins {
-  id("pl.mareklangiewicz.deps.settings") version "0.4.75" // https://plugins.gradle.org/search?term=mareklangiewicz
+  id("pl.mareklangiewicz.deps.settings") version "0.4.78" // https://plugins.gradle.org/search?term=mareklangiewicz
   id("com.gradle.develocity") version "4.6.2" // https://docs.gradle.com/develocity/gradle-plugin/
 }
 
@@ -77,7 +77,7 @@ gradle.extLib = lib(
     name = "UWidgets",
     description = "Micro widgets for Compose Multiplatform",
     githubUrl = "https://github.com/mareklangiewicz/UWidgets",
-    version = Ver(0, 0, 48),
+    version = providers.gradleProperty("karCheckVersion").orNull?.let { Ver(it) } ?: Ver(0, 0, 48),
   ),
   flags = LibFlags(
     withJvm = enableJvm,
