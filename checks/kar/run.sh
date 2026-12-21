@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # GitHub runner only, from the repository root.
 set -euo pipefail
-version="0.0.0-kar-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+# The Android demo app derives its positive versionCode from the numeric prefix.
+version="0.0.1-kar-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
 work=$(mktemp -d "$RUNNER_TEMP/kar.XXXXXXXX")
 repo="$work/repo"
 args=(--no-configuration-cache --no-parallel "-PkarCheckVersion=$version" "-PkarCheckRepo=$repo")
