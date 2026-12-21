@@ -8,7 +8,7 @@ Micro Widgets for Compose Multiplatform.
   * Useful especially to show a lot of details even on small (micro) devices
   * Useful especially for different kind of monitoring / debug info UI.
 2. Usage
-  * Dependency: `pl.mareklangiewicz:uwidgets:0.0.48` (Maven Central; targets: jvm, js, android)
+  * Dependency: `pl.mareklangiewicz:uwidgets:0.0.49` (Maven Central; targets: jvm, js, android)
   * Wrap your content in the platform implementation, or any widget fails with
     "No UWidgets implementation provided.":
     * jvm (desktop): `UWidgetsAwt { ... }` (native windows for `UWindow`)

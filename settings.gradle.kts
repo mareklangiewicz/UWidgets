@@ -77,7 +77,7 @@ gradle.extLib = lib(
     name = "UWidgets",
     description = "Micro widgets for Compose Multiplatform",
     githubUrl = "https://github.com/mareklangiewicz/UWidgets",
-    version = providers.gradleProperty("karCheckVersion").orNull?.let { Ver(it) } ?: Ver(0, 0, 48),
+    version = providers.gradleProperty("karCheckVersion").orNull?.let { Ver(it) } ?: Ver(0, 0, 49),
   ),
   flags = LibFlags(
     withJvm = enableJvm,
